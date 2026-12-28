@@ -1,0 +1,21 @@
+{
+  "name": " TORTOISE COIN",
+  "symbol": "$TORT",
+  "description": "Structured Market Tokens",
+  "image": "https://raw.githubusercontent.com/Aquas2/BROCAT/refs/heads/main/CATOSHI.png",
+  "properties": {
+    "files": [
+      {
+        "uri": "https://raw.githubusercontent.com/Aquas2/BROCAT/refs/heads/main/CATOSHI.png",
+        "type": "image/png"
+      }
+    ],
+    "category": "image",
+    "creators": [
+      {
+        "address": "2JW7Y5Gmr5x9aYVMUoXvaJHMRGKxxigDkx2BGvCFtSG3",
+        "share": 100
+      }
+    ]
+  }
+}
