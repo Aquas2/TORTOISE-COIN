@@ -2,11 +2,11 @@
   "name": " TORTOISE COIN",
   "symbol": "$TORT",
   "description": "Structured Market Tokens",
-  "image": "https://raw.githubusercontent.com/Aquas2/BROCAT/refs/heads/main/CATOSHI.png",
+  "image": "https://raw.githubusercontent.com/Aquas2/TORTOISE-COIN/refs/heads/main/tortoise%20coin.png",
   "properties": {
     "files": [
       {
-        "uri": "https://raw.githubusercontent.com/Aquas2/BROCAT/refs/heads/main/CATOSHI.png",
+        "uri": "https://raw.githubusercontent.com/Aquas2/TORTOISE-COIN/refs/heads/main/tortoise%20coin.png",
         "type": "image/png"
       }
     ],
